@@ -1,0 +1,16 @@
+# Secrets
+.env
+backend/.env
+
+# Python & Database
+venv/
+backend/venv/
+__pycache__/
+*.py[cod]
+*.db
+*.sqlite3
+
+# Node & Frontend Build
+node_modules/
+frontend/node_modules/
+frontend/dist/
